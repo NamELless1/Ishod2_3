@@ -14,3 +14,4 @@ npm install body-parser
 http://localhost:3000/zbroji
 
 poslan je broj1=3 i broj2=5
+i POSTOM se dobiva rezultat 8
